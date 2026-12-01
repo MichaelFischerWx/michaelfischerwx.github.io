@@ -379,28 +379,6 @@ html[data-theme="light"] .moon { display: none; }
   background: var(--surface-2);
 }
 
-/* stat strip */
-.metrics {
-  position: relative; z-index: 1;
-  margin-top: clamp(3rem, 6vw, 4.5rem);
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  border: 1px solid var(--line); border-radius: var(--radius);
-  background: var(--surface);
-  box-shadow: var(--shadow-sm);
-  overflow: hidden;
-}
-.metric { padding: 1.5rem 1.4rem; border-left: 1px solid var(--line); }
-.metric:first-child { border-left: none; }
-.metric dt {
-  font-size: .72rem; font-weight: 600; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--ink-3); margin-bottom: .3rem;
-}
-.metric dd {
-  font-family: var(--font-serif); font-size: 1.85rem;
-  font-weight: 600; color: var(--ink); letter-spacing: -.02em; line-height: 1.1;
-}
-.metric dd span { font-size: .95rem; color: var(--ink-3); font-family: var(--font-sans); font-weight: 500; }
-
 /* ---------------------------------------------------------------- about */
 .about-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(2.5rem, 5vw, 4rem); }
 .prose p { color: var(--ink-2); margin-bottom: 1.15rem; }
@@ -729,9 +707,6 @@ footer.site {
 @media (max-width: 1000px) {
   .hero-grid { grid-template-columns: 1fr; }
   .portrait-frame { max-width: 260px; margin-inline: 0; order: -1; }
-  .metrics { grid-template-columns: repeat(2, 1fr); }
-  .metric:nth-child(3) { border-left: none; }
-  .metric:nth-child(n+3) { border-top: 1px solid var(--line); }
   .about-grid { grid-template-columns: 1fr; }
   .project-inner, .project.flip .project-inner { grid-template-columns: 1fr; }
   .project-aside, .project.flip .project-aside { border-left: none; border-right: none; border-top: 1px solid var(--line); order: 0; }
@@ -751,9 +726,6 @@ footer.site {
 
 @media (max-width: 560px) {
   body { font-size: 1rem; }
-  .metrics { grid-template-columns: 1fr; }
-  .metric { border-left: none; }
-  .metric + .metric { border-top: 1px solid var(--line); }
   .pub { grid-template-columns: 1fr; gap: .35rem; }
   .roster.dated li { grid-template-columns: 1fr; gap: .1rem; }
   .pub-year { font-size: .85rem; letter-spacing: .06em; }
@@ -781,7 +753,7 @@ footer.site {
   .js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
   #home { padding-top: 1rem; }
   .card, .project, .pub, .roster li { break-inside: avoid; }
-  .card, .project, .roster, .facts, .metrics, .contact-card { box-shadow: none; }
+  .card, .project, .roster, .facts, .contact-card { box-shadow: none; }
   header.site, .drawer, .skip-link, .hero-actions, .project-cta, .socials { display: none !important; }
   section { padding-block: 1.5rem; }
   body { font-size: 11pt; }
@@ -891,25 +863,6 @@ footer.site {
         </picture>
       </div>
     </div>
-
-    <dl class="metrics">
-      <div class="metric">
-        <dt>Doppler radar analyses</dt>
-        <dd>1,640 <span>swaths</span></dd>
-      </div>
-      <div class="metric">
-        <dt>Storms in the archive</dt>
-        <dd>13,559 <span>global</span></dd>
-      </div>
-      <div class="metric">
-        <dt>Radar record</dt>
-        <dd>1997–2025</dd>
-      </div>
-      <div class="metric">
-        <dt>Public resources</dt>
-        <dd>3 <span>datasets &amp; tools</span></dd>
-      </div>
-    </dl>
   </div>
 </section>
 
@@ -923,10 +876,10 @@ footer.site {
         <h2 style="margin-bottom:1.6rem">Inner-core structure and intensity change</h2>
         <div class="prose">
           <p>
-            My appointment at the University of Miami spans two units: I am an Assistant Professor
-            in the <strong>Department of Atmospheric Sciences</strong> at the Rosenstiel School, and
-            core faculty at the <strong>Frost Institute for Data Science and Computing</strong>. The
-            joint appointment reflects the structure of the work, which draws on tropical
+            I hold a joint appointment at the University of Miami as an Assistant Professor in the
+            <strong>Department of Atmospheric Sciences</strong> at the Rosenstiel School and as core
+            faculty at the <strong>Frost Institute for Data Science and Computing</strong>. The two
+            roles reflect the structure of the work, which draws on tropical
             meteorology and on statistical and machine-learning methodology in roughly equal
             measure. Much of it develops from collaboration with NOAA’s Hurricane Research Division
             and the airborne radar observations that underpin it.
