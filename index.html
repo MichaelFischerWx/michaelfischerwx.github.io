@@ -844,10 +844,10 @@ footer.site {
         </div>
 
         <p class="hero-lede">
-          My research focuses on tropical cyclone structure and intensity change, particularly the
-          inner-core processes that govern rapid intensification. The work draws on airborne Doppler
-          radar, geostationary satellite observations, and machine learning, with an aim of developing
-          methods that transfer to an operational setting.
+          My research examines how tropical cyclone structure is related to intensity change,
+          with a particular focus on rapid intensification. This work uses airborne Doppler
+          radar analyses, geostationary satellite observations, and machine learning, and aims
+          to develop methods that can be applied in operational forecasting.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">View research <span class="arrow" aria-hidden="true">→</span></a>
@@ -876,27 +876,27 @@ footer.site {
         <h2 style="margin-bottom:1.6rem">Inner-core structure and intensity change</h2>
         <div class="prose">
           <p>
-            I hold a joint appointment at the University of Miami as an Assistant Professor in the
-            <strong>Department of Atmospheric Sciences</strong> at the Rosenstiel School and as core
-            faculty at the <strong>Frost Institute for Data Science and Computing</strong>. The two
-            roles reflect the structure of the work, which draws on tropical
-            meteorology and on statistical and machine-learning methodology in roughly equal
-            measure. Much of it develops from collaboration with NOAA’s Hurricane Research Division
-            and the airborne radar observations that underpin it.
+            I hold a joint appointment at the University of Miami as an Assistant Professor in
+            the <strong>Department of Atmospheric Sciences</strong> at the Rosenstiel School and
+            as core faculty at the <strong>Frost Institute for Data Science and
+            Computing</strong>. These two roles reflect the nature of my research, which
+            combines tropical meteorology with data science and machine learning. Much of this
+            work is done in collaboration with NOAA’s Hurricane Research Division and relies on
+            airborne Doppler radar observations collected by NOAA’s WP-3D aircraft.
           </p>
           <p>
-            Operational track forecasts have improved substantially over recent decades; forecasts
-            of <strong>intensity</strong> have improved far less. My work addresses that disparity.
-            Using observations, numerical simulations, and machine learning, I examine how
-            convection, vortex tilt, and the surrounding environment interact to determine whether a
-            storm undergoes rapid intensification.
+            Over the past several decades, tropical cyclone track forecasts have improved
+            substantially. However, <strong>intensity</strong> forecast errors remain large,
+            particularly for storms that undergo rapid intensification. Using observations,
+            numerical simulations, and machine learning, I examine how the vortex structure, convection, and surrounding environment of a tropical cyclone interact to
+            determine whether the storm will rapidly intensify.
           </p>
           <p>
-            A second theme concerns observational coverage. Aircraft reconnaissance samples only a
-            small fraction of global tropical cyclones, almost entirely in the North Atlantic.
-            Recent work asks how much of the storm state can be recovered from <strong>satellite-only</strong> inputs — models trained on aircraft observations but requiring none at
-            inference — in order to extend structural analysis to basins where reconnaissance is
-            unavailable.
+            A second focus is the limited observational coverage of tropical
+            cyclones. Aircraft reconnaissance samples only a small fraction of tropical cyclones
+            globally, primarily in the North Atlantic. Consequently, recent work explores whether machine learning models trained on aircraft observations, but run using only
+            <strong>satellite</strong> and environmental data, can estimate the structure of
+            storms that are not sampled by aircraft.
           </p>
         </div>
       </div>
@@ -953,8 +953,9 @@ footer.site {
       <p class="eyebrow">Research</p>
       <h2>Current research questions</h2>
       <p>
-        The questions are interdependent: results on vortex tilt inform predictor selection in the
-        statistical models, which in turn supply the data products described below.
+        These questions are closely linked. For example, results on vortex tilt help guide the
+        selection of predictors for the statistical and machine learning models, which in turn
+        produce the data products described below.
       </p>
     </div>
 
@@ -967,10 +968,11 @@ footer.site {
         </div>
         <h3>What is the predictability limit for rapid intensification?</h3>
         <p>
-          Track forecast skill has improved substantially; intensity forecast skill has not. How
-          much of the residual error is intrinsic — set by chaotic, convective-scale variability in
-          the inner core — and how much remains recoverable through improved observations and model
-          formulation?
+          Rapid intensification is thought to result from a favorable combination of processes
+          across many scales, from the large-scale environment to convection in the inner core.
+          An open question is how much of the remaining intensity forecast error is intrinsic to
+          the chaotic nature of convection, and how much can be reduced through improved
+          observations and models.
         </p>
       </article>
 
@@ -984,10 +986,11 @@ footer.site {
         </div>
         <h3>By what pathways does a tilted vortex align?</h3>
         <p>
-          A vertically misaligned vortex can align by more than one route, and the pathway taken
-          appears to condition the subsequent intensity evolution. Identifying these pathways in
-          observations, and determining what selects among them, is the subject of several recent
-          papers.
+          Achieving a vertically aligned circulation is an important step in the intensification
+          of weak tropical cyclones. However, a misaligned vortex can become aligned through
+          more than one process, such as vortex precession or the stretching of the low-level
+          circulation by convection. This work uses airborne radar observations to identify
+          which processes occur in nature and how they are related to future intensity change.
         </p>
       </article>
 
@@ -1000,9 +1003,11 @@ footer.site {
         </div>
         <h3>Over what scales is S2S tropical cyclone activity predictable?</h3>
         <p>
-          Between the synoptic forecast range and the seasonal outlook lies the subseasonal range,
-          where modes such as the MJO and BSISO modulate the timing and location of genesis. The
-          spatial and temporal limits of that predictability remain to be established.
+          Between weather forecasts and seasonal outlooks lies the subseasonal range, where
+          tropical modes of variability such as the Madden–Julian oscillation (MJO) and the
+          boreal summer intraseasonal oscillation (BSISO) modulate the timing and location of
+          tropical cyclone genesis. This work examines over what spatial and temporal scales
+          tropical cyclone activity is predictable on subseasonal-to-seasonal (S2S) time scales.
         </p>
       </article>
 
@@ -1015,9 +1020,11 @@ footer.site {
         </div>
         <h3>Can machine learning estimate 3-D storm structure in real time?</h3>
         <p>
-          Aircraft sample only a small fraction of storms. TC-SWARM evaluates whether continuously
-          available satellite and reanalysis fields can reconstruct the three-dimensional wind field
-          at latencies compatible with operational use rather than retrospective analysis.
+          Because aircraft sample only a small fraction of storms, the three-dimensional wind
+          field of most tropical cyclones is never observed. TC-SWARM explores whether satellite
+          imagery and environmental data, which are available continuously, can be used to
+          estimate the three-dimensional wind field quickly enough to be useful in real-time
+          forecasting.
         </p>
       </article>
     </div>
@@ -1032,8 +1039,9 @@ footer.site {
       <p class="eyebrow">Projects &amp; platforms</p>
       <h2>Open datasets and analysis tools</h2>
       <p>
-        Each originated as a research requirement and is now maintained as a public resource: an
-        interactive platform, a modeling framework, and an open observational dataset.
+        Each of these projects began as a tool for my own research and is now available to the
+        community: an interactive data platform, a machine learning framework, and an
+        observational dataset.
       </p>
     </div>
 
@@ -1048,17 +1056,16 @@ footer.site {
           <h3>TC-ATLAS</h3>
           <p class="tagline">Interactive access to real-time and historical tropical cyclone observations</p>
           <p>
-            TC-ATLAS integrates satellite, radar, aircraft, and environmental observations for
-            tropical cyclones within a single interactive platform. The real-time component tracks
-            active storms globally using infrared imagery, passive microwave overlays, scatterometer
-            surface winds, aircraft reconnaissance, and numerical model guidance. A global archive
-            spans the historical best-track record, and the TC-RADAR airborne Doppler database is
-            accessible case by case.
+            TC-ATLAS brings together satellite, radar, aircraft, and environmental observations
+            of tropical cyclones in a single interactive platform. Its real-time component
+            tracks active storms around the globe using infrared imagery, passive microwave
+            imagery, scatterometer surface winds, aircraft reconnaissance, and numerical model
+            guidance. Additionally, a global archive spans the historical best-track record, and
+            each analysis in the TC-RADAR airborne Doppler database can be viewed individually.
           </p>
           <p>
-            The platform is intended to serve operational situational awareness, research access to
-            the underlying observations, and instructional use, exposing the same data at each
-            level.
+            The platform is designed to serve forecasters, researchers, and students alike, with
+            each group having access to the same underlying observations.
           </p>
 
         </div>
@@ -1100,20 +1107,22 @@ footer.site {
           <h3>TC-SWARM &amp; GHOST</h3>
           <p class="tagline">Hurricane structure from satellite imagery alone</p>
           <p>
-            Aircraft reconnaissance provides the most reliable constraint on inner-core structure,
-            but samples only a minority of storms and, for those, only intermittently.
-            <strong>TC-SWARM</strong> — the Tropical Cyclone Satellite Wind Analysis and Reconstruction
-            Model — is a hierarchical machine-learning framework that learns the mapping from
-            continuously available geostationary infrared imagery and reanalysis environmental fields
-            to the three-dimensional wind fields measured by airborne Doppler radar.
+            Aircraft reconnaissance provides the most reliable observations of the tropical
+            cyclone inner core, but only a small fraction of storms are sampled, and even then
+            only intermittently. The Tropical Cyclone Satellite Wind Analysis and Reconstruction
+            Model (<strong>TC-SWARM</strong>) is a hierarchical machine learning framework
+            trained to estimate the three-dimensional wind fields observed by airborne Doppler
+            radar using geostationary infrared imagery and environmental fields from reanalysis,
+            both of which are available continuously.
           </p>
           <p>
-            Its first stage is <strong>GHOST</strong>, the Geostationary-based Hurricane Objective
-            Strength Technique, which estimates a storm’s scalar state — maximum sustained wind,
-            minimum pressure, and radius of maximum wind — from satellite and environmental data.
-            Both are trained on reconnaissance observations but require none at inference:
-            reconnaissance-informed training, reconnaissance-independent application. The objective
-            is to extend structural analysis to storms that reconnaissance does not sample.
+            The first stage of TC-SWARM is the Geostationary-based Hurricane Objective Strength
+            Technique (<strong>GHOST</strong>), which estimates a storm’s maximum sustained
+            wind, minimum pressure, and radius of maximum wind from satellite and environmental
+            data. Although both models are trained using reconnaissance observations, neither
+            requires reconnaissance data to produce an estimate. Ultimately, the goal is to
+            extend analyses of tropical cyclone structure to storms that are not sampled by
+            aircraft.
           </p>
 
           <p class="project-note">
@@ -1185,15 +1194,18 @@ footer.site {
           <h3>TC-RADAR</h3>
           <p class="tagline">Storm-centered airborne Doppler radar analyses, 1997–2025</p>
           <p>
-            The Tropical Cyclone Radar Archive of Doppler Analyses with Recentering compiles tail
-            Doppler radar observations from NOAA P-3 reconnaissance flights into a uniform,
-            storm-centered database. Version 4.0 extends the record through the 2025 season:
-            1,640 individual swath analyses and 474 merged analyses spanning the North Atlantic and
-            eastern and central North Pacific.
+            The Tropical Cyclone Radar Archive of Doppler Analyses with Recentering (TC-RADAR)
+            is a database of tail Doppler radar analyses collected by NOAA’s WP-3D aircraft over
+            nearly three decades. Version 4.0 extends the record through the 2025 season and
+            contains 1,640 individual swath analyses and 474 merged analyses of tropical
+            cyclones in the North Atlantic and the eastern and central North Pacific.
           </p>
           <p>
-            Every case carries three-dimensional winds, reflectivity, and derived kinematic fields on a
-            common grid, with multiple center-fix conventions including tilt-relative recentering. The dataset underlies much of the observational work described above and provides the training labels for TC-SWARM.
+            Each analysis contains three-dimensional wind and reflectivity fields, along with
+            derived kinematic fields, on a common storm-centered grid and is available using
+            several center-finding methods, including tilt-relative recentering. The dataset is
+            used in much of the observational work described above and provides the training
+            data for TC-SWARM.
           </p>
 
         </div>
@@ -1229,7 +1241,7 @@ footer.site {
       <div class="rule"></div>
       <p class="eyebrow">Publications</p>
       <h2>Selected work</h2>
-      <p>Selected from 20 peer-reviewed articles, with manuscripts submitted and in preparation, and invited chapters. The complete list is on Google Scholar and in the CV.</p>
+      <p>Selected articles from 20 peer-reviewed publications, along with submitted manuscripts, manuscripts in preparation, and invited book chapters. A complete list is available on Google Scholar and in my CV.</p>
     </div>
 
     <div class="pub-group">
@@ -1385,7 +1397,7 @@ footer.site {
       <div class="rule"></div>
       <p class="eyebrow">Media</p>
       <h2>In the news</h2>
-      <p>Video features, television interviews, and press coverage of recent research, and commentary on storms as they develop.</p>
+      <p>Video features, television interviews, and press coverage of my recent research, along with commentary on active storms.</p>
     </div>
 
     <div class="media-grid">
@@ -1629,10 +1641,10 @@ footer.site {
       <div class="contact-card">
         <h3>Prospective students &amp; collaborators</h3>
         <p>
-          I welcome inquiries from students interested in tropical cyclones, remote sensing, or
-          applied machine learning, and from colleagues working with TC-RADAR, TC-ATLAS, or the
-          satellite-based reconstruction models. A brief note describing your interests and
-          background is a useful starting point.
+          I welcome inquiries from prospective students interested in tropical cyclones, remote
+          sensing, or machine learning, as well as from colleagues interested in using TC-RADAR,
+          TC-ATLAS, or TC-SWARM. A brief note describing your interests and background is a
+          useful starting point.
         </p>
         <a class="btn btn-primary" href="mailto:mike.fischer@miami.edu">Send an email</a>
       </div>
